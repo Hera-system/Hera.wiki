@@ -7,7 +7,7 @@ Hera it's cross-platform server management system.
 1. Select webhook on hera
 1. Add a template
 1. Execute the template
-1. Get the result of executing the command
+1. Get the execution result
 1. Profit
 
 ## How to use Hera
@@ -20,6 +20,10 @@ Hera it's cross-platform server management system.
 1. Enter `Time execute command in seconds` and `Template ID`
 1. You can get the result of the template execution on [this page](https://hera-system.oldtyt.xyz/commands)
 1. Profit
+
+## Alerta Integrations
+
+This system supported the authorization of users from `Alerta` - from ENV `ALERTA_URL`.
 
 ### What is a template
 
